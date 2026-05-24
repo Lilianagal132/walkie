@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Walkie — гид дома и в путешествиях</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<section class="hero" id="heroSection">
+  <h1 class="main-title">Walkie</h1>
+  <p class="subtitle">— твой гид. Дома и в путешествиях.</p>
+  <div class="arrow-button" id="startButton">начать</div>
+</section>
+
+<section class="choose-route" id="chooseSection">
+  <h2 class="choose-title">ВЫБЕРИТЕ МАРШРУТ:</h2>
+  <div class="cards-container">
+    <div class="route-card" data-days="3">
+      <h3>«Сердце Казани»</h3>
+      <div class="card-desc">
+        <p>⏱️ Продолжительность: 3 дня</p>
+        <p>🏛️ 20 достопримечательностей</p>
+        <p>🏨 Отель «Центральный»</p>
+        <p>🎟️ Стоимость музеев и транспорта: 5 300 ₽</p>
+        <p>🚶 Транспорт: пешком</p>
+      </div>
+    </div>
+    <div class="route-card" data-days="5">
+      <h3>«Легенды и современность»</h3>
+      <div class="card-desc">
+        <p>⏱️ Продолжительность: 5 дней</p>
+        <p>🏛️ 26 достопримечательностей</p>
+        <p>🏨 Отель «Казанский Кремль»</p>
+        <p>🎟️ Стоимость музеев и транспорта: 9 300 ₽</p>
+        <p>🚶 Транспорт: пешком + теплоход 1 день</p>
+      </div>
+    </div>
+    <div class="route-card" data-days="7">
+      <h3>«Большое путешествие»</h3>
+      <div class="card-desc">
+        <p>⏱️ Продолжительность: 7 дней</p>
+        <p>🏛️ 37 достопримечательностей</p>
+        <p>🏨 Отель «Казанский Кремль»</p>
+        <p>🎟️ Стоимость музеев и транспорта: 10 000 ₽</p>
+        <p>🚌 Транспорт: пешком + метро + теплоход 1 день + автобус 1 день</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP PAGE -->
+<div class="map-page" id="mapPage">
+  <div class="route-header">
+    <h1 id="routeName">Загрузка...</h1>
+    <p id="routeDays"></p>
+  </div>
+  <button class="back-btn" id="backBtn">← Назад</button>
+  <div class="legend">🏛️ Достопримечательности &nbsp;|&nbsp; 🏨 Отель &nbsp;|&nbsp; ─── Маршрут по дням</div>
+  <div id="map"></div>
+</div>
+
+<div class="info-modal" id="infoModal">
+  <div class="close-modal-btn" id="closeModalBtn">&times;</div>
+  <div class="modal-content">
+    <div class="modal-left">
+      <div>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-address" id="modalAddress"></p>
+        <p class="modal-history" id="modalHistory"></p>
+      </div>
+      <div>
+        <p class="modal-meta" id="modalDuration"></p>
+        <div class="modal-price" id="modalPrice"></div>
+      </div>
+    </div>
+    <div class="modal-right">
+      <img id="modalImage" src="" alt="">
+    </div>
+  </div>
+</div>
+</body>
+</html>
